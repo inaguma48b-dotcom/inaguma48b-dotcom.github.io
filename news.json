@@ -1,44 +1,44 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "items": [
     {
-      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+      "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
       "source": "ITmedia AI+"
     },
     {
-      "title": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+      "title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
       "source": "ITmedia AI+"
     },
     {
-      "title": "AI時代の「緊急パッチ」、どう対応？ 企業が事前に決めておくべき3つのこと",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/",
+      "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
       "source": "ITmedia AI+"
     },
     {
-      "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
-      "link": "https://www.publickey1.jp/blog/26/mcp39.html",
+      "title": "ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始",
+      "link": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
       "source": "Publickey"
     },
     {
-      "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
-      "link": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+      "link": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
       "source": "Publickey"
     },
     {
-      "title": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」",
-      "link": "https://www.publickey1.jp/blog/26/post_311.html",
+      "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+      "link": "https://www.publickey1.jp/blog/26/awspostgresql.html",
       "source": "Publickey"
     },
     {
-      "title": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す - NHKニュース",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5",
+      "title": "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25歳経営者が語る、“AI時代に必要な能力”（文春オンライン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYXp6LUdHOFRFRUp1N3hENWRMcUZoQnB2c2ZDZ2dVMzJfQTFVVjBXVU14X2c2cFRqNWt3aTFsb0psN2VnZEFqRGwxb0JGUnM4VmVRS3lDX2JMLWNxR0FLaFhJeE13TkM4c1FsTzVWSDVkcXFXSkJJWkdBYllYMW8?oc=5",
       "source": "Google News"
     },
     {
-      "title": "生成AI登場で人員増えた部門、減った部門は？ デロイト調査 - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRFMzRkFadkx6QzZMQzBYcjZhLWRxaFJmWTU2cDBUaUpLSElQdWwwRmNoMFEtMmJxMy1lbWdaUElzLXhSREY2VGVKRnFRTF9yckpjWXJ3SU1KTEpvMGNUdkhuWXhndjRsem5aWA?oc=5",
+      "title": "未来の先取り展2026：AI時代の「黒電話」から“神”になれる物語装置まで、ナル先生の教え子たちが生成AIで作った力作の数々 - テクノエッジ TechnoEdge",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5icWFyRDRSaEZ4cEZ5VUpNMUxVemw3S0FCOG9IMUxVVUhfMFQ2enc0NWlIbFNLaUhHdGVOQnJmejNEc08yQU93cnZiNHJPWnBINW5WREF6NE45ZUxQWE55bzRyWENjWTA?oc=5",
       "source": "Google News"
     }
   ]
