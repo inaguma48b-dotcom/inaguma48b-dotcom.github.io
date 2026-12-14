@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "items": [
     {
-      "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
+      "title": "Geminiの「Gem」が廃止へ 知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
       "source": "ITmedia AI+"
     },
     {
-      "title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
       "source": "ITmedia AI+"
     },
     {
-      "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+      "title": "AIが性能を確かめながらCADを修正",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
       "source": "ITmedia AI+"
     },
     {
-      "title": "ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始",
-      "link": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
+      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
+      "link": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
       "source": "Publickey"
     },
     {
-      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
-      "link": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+      "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+      "link": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
       "source": "Publickey"
     },
     {
-      "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
-      "link": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+      "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+      "link": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
       "source": "Publickey"
     },
     {
-      "title": "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25歳経営者が語る、“AI時代に必要な能力”（文春オンライン） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYXp6LUdHOFRFRUp1N3hENWRMcUZoQnB2c2ZDZ2dVMzJfQTFVVjBXVU14X2c2cFRqNWt3aTFsb0psN2VnZEFqRGwxb0JGUnM4VmVRS3lDX2JMLWNxR0FLaFhJeE13TkM4c1FsTzVWSDVkcXFXSkJJWkdBYllYMW8?oc=5",
+      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析 - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tRDRESVJKaktlaWxtZHVZYzV3Nk1kT1VIRmtrY3BOdXh4YVRESXRZRFdYdlJieERqX2RFYkFiQklVRnpub2Y4cTRuUGFpdFVoY25rZGNqZVB5VDlJckpkeDk2UlJTcktMMlE?oc=5",
       "source": "Google News"
     },
     {
-      "title": "未来の先取り展2026：AI時代の「黒電話」から“神”になれる物語装置まで、ナル先生の教え子たちが生成AIで作った力作の数々 - テクノエッジ TechnoEdge",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5icWFyRDRSaEZ4cEZ5VUpNMUxVemw3S0FCOG9IMUxVVUhfMFQ2enc0NWlIbFNLaUhHdGVOQnJmejNEc08yQU93cnZiNHJPWnBINW5WREF6NE45ZUxQWE55bzRyWENjWTA?oc=5",
+      "title": "「チャッピーは日常の一部」若者の生成ＡＩ利用率は８割、２０２４年の３割から上昇…仙台大調査 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FVkVjcVFPNlQzVzVycWJOQkZSTDhEbFVzUTRKYy1rVl9SUXdINEZ6QzktZmJVOXhBXzROVUpXVE1DaGkzcmY4R3BKRnhDeS1w?oc=5",
       "source": "Google News"
     }
   ]
